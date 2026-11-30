@@ -39,7 +39,7 @@ icu_normalizer = { version = "=2.4.0", default-features = false, features = ["co
 # MIT OR Apache-2.0. Constant-time verify built in, so no `subtle` of our own.
 hmac = "=0.13.0"
 # SHA-256 for HMAC, PKCE's S256 and the RS256 digest. MIT OR Apache-2.0.
-sha2 = { version = "=0.11.1", default-features = false }
+sha2 = { version = "=0.11.2", default-features = false }
 # argon2id for demo passwords, OWASP's m=19456 KiB, t=2, p=1. MIT OR Apache-2.0. The salt is
 # ours, so the getrandom default is off.
 argon2 = { version = "=0.6.0", default-features = false, features = ["alloc", "password-hash"] }
